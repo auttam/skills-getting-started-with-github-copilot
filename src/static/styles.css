@@ -74,6 +74,72 @@ section h3 {
   margin-bottom: 8px;
 }
 
+.participants-section {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-left: 3px solid #3949ab;
+  border-radius: 0 5px 5px 0;
+  background-color: #eef0fb;
+}
+
+.participants-section h5 {
+  margin-bottom: 6px;
+  color: #1a237e;
+  font-size: 0.9rem;
+}
+
+.participant-list {
+  padding-left: 0;
+  list-style: none;
+  color: #4b5563;
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+
+.participant-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.participant-list li + li {
+  margin-top: 3px;
+}
+
+.participant-name {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.participant-list .empty-participants {
+  display: block;
+  color: #6b7280;
+  font-style: italic;
+}
+
+.participants-section .delete-participant {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 5px;
+  color: #b42318;
+  background-color: transparent;
+  border-radius: 4px;
+}
+
+.participants-section .delete-participant:hover,
+.participants-section .delete-participant:focus-visible {
+  color: #912018;
+  background-color: #fee4e2;
+}
+
+.participants-section .delete-participant:disabled {
+  cursor: wait;
+  opacity: 0.5;
+}
+
 .form-group {
   margin-bottom: 15px;
 }
